@@ -11,7 +11,9 @@
   <a href="https://github.com/Shaukatali72?tab=overview">📈 GitHub activity</a>
 </p>
 
-## Hey, I'm Shaukatali 👋
+## Hi, I'm Shaukatali 👋
+
+**Mobile Software Engineer · Flutter Developer · AI-assisted engineering**
 
 I'm a **Flutter developer with nearly 4 years of mobile development experience**, focused on building clean, intuitive mobile experiences and maintainable application architecture. I'm extending that foundation into full-stack development with Python APIs and practical AI-assisted engineering workflows.
 
@@ -20,13 +22,34 @@ I'm a **Flutter developer with nearly 4 years of mobile development experience**
 - 🧠 **Exploring:** AI integrations, prompt engineering, evaluation harnesses and iterative agent workflows
 - 🧪 **Engineering:** feature-based architecture, reusable components, testing and code review
 
-## My engineering stack
+## Engineering toolkit
 
-<img src="assets/stack-map.svg" width="100%" alt="Engineering stack map: Flutter and Dart mobile clients, Python and FastAPI APIs, REST and SQLite, Git, CI and tests.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/stack-map.svg">
+  <img src="assets/engineering-system-2027.svg" width="100%" alt="Animated engineering system: Flutter and Dart mobile clients connect to Python and FastAPI services, followed by Git, CI and tests.">
+</picture>
+
+## How I build
+
+<img src="assets/engineering-loop-2027.svg" width="100%" alt="Iterative engineering loop: scope requirements and prompts, build using Flutter and APIs, verify with tests and evaluation harnesses, refine from feedback, and repeat.">
+
+I combine mobile-first architecture with AI-assisted implementation and review. My current focus is making agent workflows more reliable through **prompt engineering, evaluation harnesses and iterative feedback loops**, while keeping testing and human judgment central.
+
+## Spotlight — Lumivex
+
+**An AI-assisted video editing development preview for mobile and desktop.**
+
+[<img src="https://raw.githubusercontent.com/Shaukatali72/lumivex/main/docs/screenshots/desktop-editor.jpg" width="100%" alt="Lumivex Flutter desktop editing interface with timeline, preview, and inspector">](https://github.com/Shaukatali72/lumivex)
+
+Flutter · Python / FastAPI · FFmpeg · multilingual caption and media-generation integrations
+
+One responsive editing workspace for Android, iOS, Windows and macOS. This project is a development foundation: see the repository for verified capabilities, platform build status and outstanding editor features.
+
+[Explore Lumivex ↗](https://github.com/Shaukatali72/lumivex)
 
 ## Featured builds
 
-Three projects that connect mobile design, backend services and developer workflows. Select a preview to explore its source code and documentation.
+Three more projects that connect mobile design, backend services and developer workflows. Select a preview to explore its source code and documentation.
 
 | **AgentForge** | **FleetIQ** | **DevPilot** |
 | :---: | :---: | :---: |
@@ -40,6 +63,7 @@ Three projects that connect mobile design, backend services and developer workfl
 
 | Project | What it demonstrates |
 | :--- | :--- |
+| [Lumivex](https://github.com/Shaukatali72/lumivex) | Cross-platform video editing and AI-assisted caption and media workflows |
 | [Orbit AI](https://github.com/Shaukatali72/orbit-ai) | Chat, document-text Q&A and task workspace |
 | [DevPilot](https://github.com/Shaukatali72/dev-pilot) | Advisory code review, findings and evaluation fixtures |
 | [AgentForge](https://github.com/Shaukatali72/agentforge) | Agent workflow evaluation and token-coverage checks |
@@ -77,5 +101,5 @@ I'm interested in remote Flutter, mobile engineering and full-stack collaboratio
 
 <p align="center">
   <b>Build with purpose. Design with care. Keep improving.</b><br>
-  <a href="assets/developer-terminal-static.png">Static banner</a> · <a href="scripts/render_banner.py">Banner source</a>
+  <a href="assets/developer-terminal-static.png">Static banner</a> · <a href="assets/stack-map.svg">Static stack map</a> · <a href="scripts/render_banner.py">Banner source</a>
 </p>

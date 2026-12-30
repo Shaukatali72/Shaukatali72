@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="218" viewBox="0 0 960 218" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering stack map</title><desc id="desc">Mobile client: Flutter and Dart; API and data: Python, FastAPI, SQLite and REST; delivery: Git, tests and CI.</desc>
+  <rect x="1" y="1" width="958" height="216" rx="19" fill="#0e1727" stroke="#294358"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="25" y="31" font-size="13" font-weight="bold" fill="#67e8f9" letter-spacing="2">SYSTEM MAP / FROM UI TO DELIVERY</text>
+    <g>
+      <rect x="24" y="52" width="282" height="142" rx="13" fill="#12283b" stroke="#2095ad"/>
+      <rect x="43" y="72" width="24" height="39" rx="4" fill="none" stroke="#67e8f9" stroke-width="2"/>
+      <path d="M49 80h12M52 104h6" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
+      <text x="80" y="86" font-size="17" fill="#67e8f9" font-weight="bold">MOBILE CLIENT</text>
+      <text x="43" y="139" font-size="24" fill="#f1f5f9" font-weight="bold">Flutter · Dart</text>
+      <text x="43" y="166" font-size="15" fill="#b7d1df">BLoC / Cubit · UI architecture</text>
+    </g>
+    <path d="M307 123h18m-6-5 6 5-6 5" fill="none" stroke="#5eead4" stroke-width="2" stroke-linecap="round"/>
+    <g>
+      <rect x="330" y="52" width="300" height="142" rx="13" fill="#172338" stroke="#6374cc"/>
+      <path d="M350 77h23l7 9-7 9h-23l-7-9z" fill="none" stroke="#a5b4fc" stroke-width="2"/>
+      <text x="391" y="86" font-size="17" fill="#a5b4fc" font-weight="bold">API &amp; DATA</text>
+      <text x="350" y="139" font-size="24" fill="#f1f5f9" font-weight="bold">Python · FastAPI</text>
+      <text x="350" y="166" font-size="15" fill="#bfc8e2">REST · SQLite · Validation</text>
+    </g>
+    <path d="M631 123h18m-6-5 6 5-6 5" fill="none" stroke="#a5b4fc" stroke-width="2" stroke-linecap="round"/>
+    <g>
+      <rect x="654" y="52" width="282" height="142" rx="13" fill="#12302f" stroke="#369e87"/>
+      <circle cx="674" cy="85" r="13" fill="none" stroke="#5eead4" stroke-width="2"/>
+      <path d="m668 85 4 4 8-9" fill="none" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="701" y="86" font-size="17" fill="#5eead4" font-weight="bold">QUALITY &amp; DELIVERY</text>
+      <text x="673" y="139" font-size="24" fill="#f1f5f9" font-weight="bold">Git · CI · Tests</text>
+      <text x="673" y="166" font-size="15" fill="#b0d3ca">Code review · Docker</text>
+    </g>
+  </g>
+</svg>

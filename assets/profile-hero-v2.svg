@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" aria-labelledby="title desc">
+<title id="title">Shaukatali Momin — Mobile Software Engineer</title>
+<desc id="desc">Flutter and Dart mobile engineering, Python APIs, and AI-assisted development. An abstract mobile application connects to backend and evaluation nodes, with animated data signals.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080e1b"/><stop offset=".65" stop-color="#101d34"/><stop offset="1" stop-color="#191b3b"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38bdf8"/><stop offset=".55" stop-color="#344971"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06b6d4"/><stop offset=".52" stop-color="#3b82f6"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10243c"/><stop offset="1" stop-color="#203053"/></linearGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6b88b9" stroke-opacity=".14"/></pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="958" height="306" rx="25"/></clipPath>
+</defs>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<g clip-path="url(#clip)">
+  <rect x="1" y="1" width="958" height="306" rx="25" fill="url(#bg)"/>
+  <path d="M600 -25H1000V340H490L725 90Z" fill="#26385a" opacity=".3"/>
+  <rect x="571" y="0" width="390" height="308" fill="url(#grid)"/>
+  <path d="M600 -10 390 320M682 -10 473 320M940 -30 731 308" fill="none" stroke="#556eaa" stroke-opacity=".18" stroke-width="1.4"/>
+  <ellipse cx="797" cy="154" rx="155" ry="130" fill="#203965" opacity=".25"/>
+  <path d="M617 154H640V79H692M617 154H640V235H692M833 102H861V71H915M833 199H861V241H915" fill="none" stroke="#4a5e88" stroke-width="2"/>
+  <path class="motion" d="M617 154H640V79H692M617 154H640V235H692M833 102H861V71H915M833 199H861V241H915" fill="none" stroke="url(#glow)" stroke-width="3" pathLength="100" stroke-linecap="round" stroke-dasharray="10 90"><animate attributeName="stroke-dashoffset" values="100;0" dur="4s" repeatCount="indefinite"/></path>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- Brand name and engineering focus -->
+    <path d="m43 51 12-12 12 12-12 12z" fill="url(#glow)"/>
+    <path d="m49 51 6-6 6 6-6 6z" fill="#0b1220"/>
+    <text x="80" y="55" font-size="13" fill="#9cdcfb" font-weight="700" letter-spacing="2">FLUTTER / SOFTWARE ENGINEERING</text>
+    <text x="42" y="115" font-size="50" font-weight="700" letter-spacing="-1.7" fill="#f5f8ff">Shaukatali Momin</text>
+    <text x="43" y="155" font-size="25" font-weight="600" fill="#b9d9ff">Mobile Software Engineer</text>
+    <rect x="44" y="183" width="488" height="2" rx="1" fill="#344b6d"/>
+    <rect x="44" y="183" width="142" height="2" rx="1" fill="url(#glow)"/>
+    <rect class="motion" x="44" y="183" width="105" height="2" rx="1" fill="#7dd3fc" opacity=".75"><animate attributeName="x" values="44;427;44" dur="6s" repeatCount="indefinite"/></rect>
+    <text x="43" y="218" font-size="19" font-weight="600" fill="#e4edff">Flutter · Dart · Python APIs · AI workflows</text>
+    <text x="43" y="253" font-size="15.5" fill="#a7b8d4">Nearly four years building mobile experiences.</text>
+    <!-- Stylized app UI and its surrounding services -->
+    <g>
+      <rect x="666" y="50" width="155" height="221" rx="22" fill="#060b17" stroke="#42648d" stroke-width="2"/>
+      <rect x="675" y="60" width="137" height="201" rx="15" fill="url(#screen)" stroke="#243c5b"/>
+      <rect x="721" y="66" width="43" height="5" rx="2.5" fill="#587096"/>
+      <path d="M690 88h46" stroke="#b5d8ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M691 101h83" stroke="#577497" stroke-width="3" stroke-linecap="round"/>
+      <rect x="689" y="115" width="109" height="60" rx="10" fill="#103b56" stroke="#267e9f"/>
+      <path d="M701 153l19-13 15 6 20-15 25 3" fill="none" stroke="#50dcff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+      <circle cx="780" cy="134" r="4" fill="#a5f3fc"/>
+      <rect x="689" y="186" width="51" height="36" rx="7" fill="#23365a"/>
+      <rect x="747" y="186" width="51" height="36" rx="7" fill="#302d56"/>
+      <path d="M699 199h19m-19 11h28M757 199h15m-15 11h29" stroke="#6c9cd6" stroke-width="3" stroke-linecap="round"/>
+      <rect x="729" y="244" width="29" height="3" rx="1.5" fill="#778db0"/>
+      <rect x="571" y="132" width="74" height="44" rx="12" fill="#112d48" stroke="#2b7eac"/>
+      <path d="m584 146 6 6-6 6m15-13 6 6-6 6" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round"/>
+      <text x="611" y="156" font-size="12" font-weight="700" fill="#b6e8ff">UI</text>
+      <rect x="853" y="47" width="79" height="48" rx="10" fill="#182c47" stroke="#4c78bb"/>
+      <path d="M866 60v21m-5-16h10m-10 11h10" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="880" y="76" font-size="13" font-weight="700" fill="#bfdbfe">API</text>
+      <rect x="853" y="218" width="79" height="48" rx="10" fill="#302a51" stroke="#866ad1"/>
+      <path d="m865 230 6 7-6 7-6-7z" fill="none" stroke="#c4b5fd" stroke-width="1.8"/>
+      <text x="881" y="245" font-size="13" font-weight="700" fill="#ddd6fe">AI</text>
+    </g>
+    <circle class="motion" r="4" fill="#67e8f9"><animateMotion path="M645 154H654V108H666" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle class="motion" r="4" fill="#93c5fd"><animateMotion path="M821 102H861V71H879" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle class="motion" r="4" fill="#c4b5fd"><animateMotion path="M821 199H861V241H879" dur="3.2s" begin="1s" repeatCount="indefinite"/></circle>
+  </g>
+</g>
+<rect x="1" y="1" width="958" height="306" rx="25" fill="none" stroke="url(#edge)" stroke-opacity=".75"/>
+</svg>

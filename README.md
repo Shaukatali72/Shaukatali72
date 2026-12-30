@@ -1,19 +1,14 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/developer-terminal-static.png">
-    <img src="assets/developer-terminal.gif" width="100%" alt="Shaukatali Momin — Flutter Developer. Mobile engineering, Python APIs and AI workflows.">
-  </picture>
+  <img src="assets/profile-hero-v2.svg" width="100%" alt="Shaukatali Momin — Mobile Software Engineer. Flutter, Dart, Python APIs and AI workflows.">
 </p>
 
 <p align="center">
-  <a href="https://shaukatali-momin-portfolio.extraordinaryreed8.chatgpt.site/">🌐 Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Shaukatali72?tab=repositories">📦 Repositories</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Shaukatali72?tab=overview">📈 GitHub activity</a>
+  <a href="https://shaukatali-momin-portfolio.extraordinaryreed8.chatgpt.site/"><img src="assets/nav-portfolio-v2.svg" width="234" alt="Portfolio — work and experience"></a>&nbsp;
+  <a href="https://github.com/Shaukatali72?tab=repositories"><img src="assets/nav-repositories-v2.svg" width="234" alt="Repositories — explore source code"></a>&nbsp;
+  <a href="https://github.com/Shaukatali72?tab=overview"><img src="assets/nav-activity-v2.svg" width="234" alt="GitHub activity — view contributions"></a>
 </p>
 
-## Hi, I'm Shaukatali 👋
-
-**Mobile Software Engineer · Flutter Developer · AI-assisted engineering**
+## About me
 
 I'm a **Flutter developer with nearly 4 years of mobile development experience**, focused on building clean, intuitive mobile experiences and maintainable application architecture. I'm extending that foundation into full-stack development with Python APIs and practical AI-assisted engineering workflows.
 
@@ -101,5 +96,5 @@ I'm interested in remote Flutter, mobile engineering and full-stack collaboratio
 
 <p align="center">
   <b>Build with purpose. Design with care. Keep improving.</b><br>
-  <a href="assets/developer-terminal-static.png">Static banner</a> · <a href="assets/stack-map.svg">Static stack map</a> · <a href="scripts/render_banner.py">Banner source</a>
+  <a href="assets/profile-hero-v2.svg">Header artwork</a> · <a href="assets/stack-map.svg">Static stack map</a>
 </p>
